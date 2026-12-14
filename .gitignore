@@ -1,0 +1,20 @@
+# 本机环境及下载
+.cache/
+.venv/
+apps/
+__pycache__/
+*.py[cod]
+# 独立的上游 Git 仓库
+/Fantasy-Map-Generator/
+/MapGenerator/
+# 大型资源及生成物
+/heightmaps_input/
+/heightmaps_output/
+/projections/
+/concepts/
+/scripts/vendor/
+# 私密本机配置
+.env
+.env.*
+!.env.example
+*.log
